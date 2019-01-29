@@ -10,3 +10,5 @@ Both of these integrate nicely with the current Keras version. Thanks to the aut
 
 For the purpose of this excercise, we will use the data provided by the Kaggle Competition "Histopathologic Cancer Detection". The data for this can be downloaded with a Kaggle account at the following location: https://www.kaggle.com/c/histopathologic-cancer-detection/data
 ![](https://github.com/comicencyclo/TransferLearning_DiscriminativeFineTuning/blob/master/kaggle_comp.png)
+
+Image and Data Credit: www.kaggle.com
